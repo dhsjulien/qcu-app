@@ -1,0 +1,679 @@
+[
+    {
+        "id": 1,
+        "question": "Dans quel cas, selon le code pénal, existe-t-il une présomption de légitime défense ?",
+        "choices": [
+            "Pour repousser de nuit l'entrée par effraction, violence ou ruse dans tout lieu",
+            "Pour se défendre contre les auteurs de vol ou de pillage exécutés même sans violence",
+            "Pour repousser de nuit l'entrée par effraction, violence ou ruse dans un lieu habité",
+            "Pour repousser de nuit comme de jour l'entrée par violence ou ruse dans un lieu habité"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 2,
+        "question": "Quelles sont les conditions de l'agression en légitime défense ?",
+        "choices": [
+            "Elle doit être injustifiée, réelle et actuelle",
+            "Elle doit être nécessaire, immédiate et proportionnée à l'attaque",
+            "Elle doit être simultanée, nécessaire et justifiée",
+            "Elle doit être immédiate, justifiée et proportionnée à l'attaque"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 3,
+        "question": "Quels sont les principes de la République ?",
+        "choices": [
+            "Indivisible, laïque, démocratique, sociale",
+            "Égale, tolérante, libre, entraide",
+            "Divisible, religieuse, tyrannique, élégante",
+            "Indivisible, tolérante, libérale, écologique"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 4,
+        "question": "Un agent de prévention et de sécurité au regard du livre VI du CSI :",
+        "choices": [
+            "Article 712-1 du CSI...",
+            "Article L611-1 du CSI...",
+            "Article 222-2 du CSI...",
+            "Article 311-1 du CSI..."
+        ],
+        "correct": 1
+    },
+    {
+        "id": 5,
+        "question": "Quelle est la condition pour le renouvellement d'une carte professionnelle ?",
+        "choices": [
+            "Aucune des réponses",
+            "Conformément aux articles R128-8 et R132-5...",
+            "Conformément aux articles R612-17 et R622-15...",
+            "Conformément aux articles R512-12 et R525-15..."
+        ],
+        "correct": 2
+    },
+    {
+        "id": 6,
+        "question": "Quel est le rôle d'un agent de prévention et de filtrage ?",
+        "choices": [
+            "Garder les lieux et refuser l'accès...",
+            "Analyser et interpréter les alarmes...",
+            "Rôle défini par le directeur",
+            "Aucune des réponses"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 7,
+        "question": "Qu'est-ce qui constitue un cas de présomption en légitime défense ?",
+        "choices": [
+            "Se défendre contre les auteurs de vols ou de pillages exécutés avec violence",
+            "Se défendre en cas de désaccord",
+            "Repousser de nuit l'entrée par effraction, violence ou ruse dans un lieu habité",
+            "Aucune des réponses"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 8,
+        "question": "Un Agent de Prévention et de Sécurité d'un service interne doit :",
+        "choices": [
+            "Se soumettre au code de déontologie",
+            "Disposer d'une carte professionnelle",
+            "Se soumettre à l'application du Livre VI",
+            "Toutes les réponses sont exactes",
+            "Porter une tenue réglementaire"
+        ],
+        "correct": 3
+    },
+    {
+        "id": 9,
+        "question": "Le respect de la vie privée se trouve dans quel article ?",
+        "choices": [
+            "Article 221-1 du code pénal",
+            "Article 9 du code pénal",
+            "Article 9 du code civil",
+            "Article 222-7 du code pénal"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 10,
+        "question": "Dans quel document s'inscrit la liberté d'aller et venir ?",
+        "choices": [
+            "Article 9 de la Déclaration universelle des droits de l'homme",
+            "Article 10 de la Déclaration universelle des droits de l'homme",
+            "Article 55 de la Déclaration universelle des droits de l'homme",
+            "Article 13 de la Déclaration universelle des droits de l'homme"
+        ],
+        "correct": 3
+    },
+    {
+        "id": 11,
+        "question": "L'effraction consiste :",
+        "choices": [
+            "Aucune des réponses",
+            "À escalader une clôture",
+            "À agir avec force pour entrer dans un espace fermé sans y être autorisé",
+            "Sonner et attendre l'ouverture"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 12,
+        "question": "Je ne peux pas devenir formateur en sécurité privée si :",
+        "choices": [
+            "Je suis formateur dans un autre domaine",
+            "J'ai eu une interdiction temporaire d'exercer",
+            "Je n'ai pas passé mon TFP APS",
+            "J'ai fait un excès de vitesse",
+            "J'ai été agent de sécurité privée"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 13,
+        "question": "Que contient le casier judiciaire B3 ?",
+        "choices": [
+            "Toutes les condamnations pénales",
+            "Tous les délits",
+            "Tous les crimes",
+            "Les condamnations les plus graves"
+        ],
+        "correct": 3
+    },
+    {
+        "id": 14,
+        "question": "À quel moment doit-on entraver un individu ?",
+        "choices": [
+            "Dès qu'il a commis un vol",
+            "Lorsqu'il est dangereux pour lui-même ou autrui",
+            "Dès qu'il a commis n'importe quelle infraction",
+            "À chaque fois"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 15,
+        "question": "Lors d'une agression pendant une appréhension, quelle attitude adopter ?",
+        "choices": [
+            "Aucune des autres réponses",
+            "Réagir conformément aux possibilités légales de légitime défense",
+            "Ne pas déposer plainte",
+            "Éviter de voir un médecin",
+            "Accepter comme risque du métier"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 16,
+        "question": "Un agent qui commet un homicide volontaire pour interrompre un crime contre un bien :",
+        "choices": [
+            "N'est pas pénalement responsable",
+            "Est pénalement responsable"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 17,
+        "question": "Un agent peut-il appréhender un individu entrant avec une matraque ?",
+        "choices": [
+            "Il peut juste l'aborder",
+            "Oui au titre de l'article 73 du CPP",
+            "Oui au titre de l'état de nécessité",
+            "Non car pas d'infraction",
+            "Aucune des réponses"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 18,
+        "question": "En cas de renouvellement réglementaire de la carte professionnelle, peut-il exercer ?",
+        "choices": [
+            "Oui prévu au R612-17 du CSI",
+            "Oui avec autorisation de l'employeur",
+            "Non il doit attendre"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 19,
+        "question": "Il est interdit à un agent de sécurité de :",
+        "choices": [
+            "Usage des informations selon article 643-2",
+            "Usage des informations selon article 613-1",
+            "Usage des informations selon article 612-4",
+            "Aucune des réponses"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 20,
+        "question": "Quel article concerne la non-assistance à personne en danger ?",
+        "choices": [
+            "Article 223-6 du code pénal",
+            "Article 122-7 du code pénal",
+            "Article 63 du code pénal",
+            "Article 73 du code pénal"
+        ],
+        "correct": 0
+    },
+
+
+    {
+    "id": 21,
+    "question": "Pour ses missions de sécurité intérieure, la gendarmerie est sous l'autorité opérationnelle du :",
+    "choices": [
+        "Ministère de la défense et des armées",
+        "Ministère de la justice",
+        "Ministère de l'intérieur",
+        "Aucune des réponses"
+    ],
+    "correct": 2
+    },
+    {
+    "id": 22,
+    "question": "Je suis un agent rondier, je viens d'apprendre par lettre recommandée que j'ai perdu mon permis de conduire, que dois-je faire ?",
+    "choices": [
+        "Aucune des réponses sont justes",
+        "Je ne dis rien, je continue mon travail",
+        "Je préviens mon employeur afin de trouver une solution transitoire",
+        "Je perds mon travail et ma carte professionnelle"
+    ],
+    "correct": 2
+    },
+    {
+    "id": 23,
+    "question": "La légitime défense est traitée dans les articles du code pénal :",
+    "choices": [
+        "Uniquement l'article 73",
+        "Aucune des réponses précédentes",
+        "Articles 223-5, 223-6, 223-7",
+        "Article 122-5"
+    ],
+    "correct": 3
+    },
+    {
+    "id": 24,
+    "question": "Le port et transport d'armes sans motif légitime, de type générateur d'aérosol :",
+    "choices": [
+        "Interdits selon l'article L415-1",
+        "Aucune des réponses sont justes",
+        "Toléré si dommage léger",
+        "Interdits selon l'article R315-1 du CSI"
+    ],
+    "correct": 3
+    },
+    {
+    "id": 25,
+    "question": "Je suis en situation de pouvoir agir immédiatement contre une atteinte à l'intégrité physique d'une personne :",
+    "choices": [
+        "Je n'agis pas",
+        "J'agis même s'il y a risque pour moi",
+        "Je n'agis jamais sauf si armé",
+        "J'agis s'il n'y a pas de risque pour moi ou pour autrui",
+        "Aucune des autres réponses"
+    ],
+    "correct": 3
+    },
+    {
+    "id": 26,
+    "question": "Définition d'une arme par destination :",
+    "choices": [
+        "Article 226-6",
+        "Article 132-75",
+        "Article 55",
+        "Aucune des réponses sont justes"
+    ],
+    "correct": 1
+    },
+    {
+    "id": 27,
+    "question": "Qui représente symboliquement la République française ?",
+    "choices": [
+        "La femme du Président",
+        "La Vierge",
+        "La Vénus de Milo",
+        "Rien",
+        "Marianne"
+    ],
+    "correct": 4
+    },
+    {
+    "id": 28,
+    "question": "Un agent masculin peut-il appréhender une femme auteur d'un vol ?",
+    "choices": [
+        "Appeler une collègue",
+        "Ne peut rien faire",
+        "Demander autorisation",
+        "Agit conformément à l'article 73 du CPP",
+        "Aucune des autres réponses"
+    ],
+    "correct": 3
+    },
+    {
+    "id": 29,
+    "question": "L'obtention de la carte professionnelle nécessite :",
+    "choices": [
+        "Parler français depuis 5 ans",
+        "Connaissance évaluée librement",
+        "Test TOEIC",
+        "Test défini par la réglementation"
+    ],
+    "correct": 2
+    },
+    {
+    "id": 30,
+    "question": "Les agents exerçant des activités de protection physique des personnes :",
+    "choices": [
+        "Ne peuvent être armés",
+        "Aucune des réponses",
+        "Peuvent être armés catégorie B selon L613-12",
+        "Peuvent être armés en tenue"
+    ],
+    "correct": 0
+    },
+    {
+    "id": 31,
+    "question": "Violence avec ITT de plus de 8 jours : qualification ?",
+    "choices": [
+        "Délit",
+        "Aucune des autres réponses",
+        "Rappel à la loi",
+        "Crime",
+        "Contravention"
+    ],
+    "correct": 0
+    },
+    {
+    "id": 32,
+    "question": "Le Premier ministre est nommé par :",
+    "choices": [
+        "Les députés et sénateurs",
+        "Le Président de la République",
+        "Les citoyens",
+        "L'armée française",
+        "Ses ministres"
+    ],
+    "correct": 1
+    },
+    {
+    "id": 33,
+    "question": "Limites d'exercice d'un APS sur la voie publique :",
+    "choices": [
+        "Uniquement à l'intérieur des bâtiments",
+        "À l'intérieur et dans les lieux dont ils ont la garde",
+        "Article L633-1",
+        "Aucune des réponses"
+    ],
+    "correct": 1
+    },
+    {
+    "id": 34,
+    "question": "Trois éléments constitutifs d'une infraction :",
+    "choices": [
+        "Délictuelle, criminelle, contraventionnelle",
+        "Légal, pénal et délit",
+        "Pénal, matériel et moral",
+        "Légal, matériel et moral"
+    ],
+    "correct": 3
+    },
+    {
+    "id": 35,
+    "question": "Quel casier judiciaire consulte le CNAPS ?",
+    "choices": [
+        "B1",
+        "Toutes les réponses",
+        "B3",
+        "B2"
+    ],
+    "correct": 3
+    },
+    {
+    "id": 36,
+    "question": "Vous appréhendez un mineur de 16 ans pour vol :",
+    "choices": [
+        "Avertissement",
+        "Appeler les forces de l'ordre",
+        "Faire signer reconnaissance",
+        "Aucune des autres réponses",
+        "Le fouiller"
+    ],
+    "correct": 1
+    },
+    {
+    "id": 37,
+    "question": "Agent en grande surface peut-il appréhender un individu entrant avec matraque ?",
+    "choices": [
+        "Article 73 toute personne",
+        "Article 803",
+        "Article 73 flagrant délit",
+        "Aucune des réponses"
+    ],
+    "correct": 0
+    },
+    {
+    "id": 38,
+    "question": "Les articles 226-1 et 226-2 définissent les sanctions :",
+    "choices": [
+        "Atteinte à l'intimité de la vie privée",
+        "Mise en danger d'autrui",
+        "Vol aggravé",
+        "Vol simple"
+    ],
+    "correct": 0
+    },
+    {
+    "id": 39,
+    "question": "Abstention volontaire de combattre un sinistre :",
+    "choices": [
+        "Article 253-7",
+        "Article 223-7",
+        "Article 423-7",
+        "Article 323-7"
+    ],
+    "correct": 1
+    },
+    {
+    "id": 40,
+    "question": "Constitue une rébellion le fait d'opposer une résistance violente :",
+    "choices": [
+        "Article 633-6",
+        "Article 433-6",
+        "Article 533-6",
+        "Article 833-6"
+    ],
+    "correct": 1
+    },
+    {
+        "id": 41,
+        "question": "Quel article du code pénal traite le vol ?",
+        "choices": [
+        "article 223-6 du code pénal",
+        "article 53 du code pénal",
+        "article 226-1 du code pénal",
+        "article 311- 1 du code pénal"
+        ],
+        "correct": 3
+    },
+    {
+        "id": 42,
+        "question": "Où se trouve siège le Sénat ?",
+        "choices": [
+        "l'Elysée",
+        "Versailles",
+        "Au Palais du Luxembourg",
+        "Au quai Branly",
+        "A Matignon"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 43,
+        "question": "Qu'est ce qui constitue un cas de présomption en légitime défense conformément à l'article 122-6-2 du code pénal?",
+        "choices": [
+        "aucune des réponses",
+        "se défendre verbalement",
+        "se défendre en cas de désaccord",
+        "se défendre contre les auteurs de vols ou de pillages exécutés avec violence."
+        ],
+        "correct": 3
+    },
+    {
+        "id": 44,
+        "question": "Quelles sont les conséquences de la perte définitive de la carte professionnelle pour un APS ?",
+        "choices": [
+        "rupture immédiate du contrat de travail conformément l'article L612-21 du CSI",
+        "Aucune des réponses sont justes",
+        "l'employeur doit proposer un reclassement a l'agent dans son domaine d'activité conformément a l'article 113-6 du CSI",
+        "l'employeur vous accorde une dérogation administrative conformément a l'article 26 du CSI"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 45,
+        "question": "Conformément au code de déontologie, les acteurs de la sécurité privée doivent respecter la confidentialité des informations dont ils ont eu connaissance dans le cadre de leur activité :",
+        "choices": [
+        "Aucune des autres réponses",
+        "Sous réserve des cas prévus ou autorisés par la loi (ex: procédure judiciaire)",
+        "Sauf en cas d'accord préalable de leur ancien chef de poste",
+        "Dans le respect d'un délai de 5 ans",
+        "Dans tous les cas"
+        ],
+        "correct": 1
+    },
+    {
+        "id": 46,
+        "question": "Les agents de sécurités employés par un bailleur immeuble a usage habitation peuvent être armés ?",
+        "choices": [
+        "non, ils ne font pas partis des forces de l'ordre publique",
+        "oui, ils sont autorisés a porter toute les armes de catégorie D",
+        "oui, ils peuvent être armes de bâton, de shocker et d'une bombe au poivre conformément au R513-1",
+        "oui, ils peuvent être armés de bâton de type tonfas conformément au règlement R614-1 du CSIA"
+        ],
+        "correct": 3
+    },
+    {
+        "id": 47,
+        "question": "Qu'appelle-t-on le Palais Bourbon ?",
+        "choices": [
+        "Le Conseil constitutionnel",
+        "La résidence du Premier ministre",
+        "Le Sénat",
+        "Le Conseil d'Etat",
+        "L'Assemblée nationale"
+        ],
+        "correct": 4
+    },
+    {
+        "id": 48,
+        "question": "Un APS peut-il exercer sur la voie publique?",
+        "choices": [
+        "Aucune des réponses",
+        "A titre exceptionnel sur la voie publique avec autorisation du Maire",
+        "A titre exceptionnel par les organisateurs de la manifestations",
+        "A titre exceptionnel sur la voie publique avec autorisation du Préfet du département"
+        ],
+        "correct": 3
+    },
+    {
+        "id": 49,
+        "question": "Je suis agent de prévention et de sécurité, intervenant en sous-traitance, pour une autre entreprise de sécurité, quelle tenue dois-je porter ?",
+        "choices": [
+        "Peu importe la tenue, seule la carte professionnelle compte",
+        "Aucune des autres réponses",
+        "La tenue de mon entreprise",
+        "Je dois porter ma tenue mais avec les insignes et les logos de l'entreprise qui détient le contrat",
+        "La tenue de l'entreprise qui détient le contrat"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 50,
+        "question": "En tant qu'agent rondier puis-je utiliser un gyrophare orange en dehors de mon site ?",
+        "choices": [
+        "OUI, cela est autorisé",
+        "réservé uniquement au agent GPIS",
+        "C'est toléré par les forces de l'ordre",
+        "NON, cela est interdit"
+        ],
+        "correct": 3
+    },
+    {
+        "id": 51,
+        "question": "Quelle situation est considérée comme un cas d'aggravation de l'infraction de vol ? Le fait de commettre un vol :",
+        "choices": [
+        "Dans un magasin après avoir rendu inopérantes les caméras de surveillance",
+        "Aucune des autres réponses",
+        "Dans un magasin après s'être laissé enfermer volontairement à la fermeture des portes",
+        "En s'enfuyant après le larcin",
+        "En prenant indûment la qualité d'une personne dépositaire de l'autorité publique"
+        ],
+        "correct": 4
+    },
+    {
+        "id": 52,
+        "question": "Dans quelles circonstances un agent de sécurité en poste peut-il appréhender une personne ?",
+        "choices": [
+        "En cas de comportement irrespectueux vis-à-vis des autres usagers du site",
+        "Aucune des réponses",
+        "En cas de crime flagrant à l'intérieur du site"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 53,
+        "question": "Quels sont les différentes formes de libertés publiques ?",
+        "choices": [
+        "Aucune des réponses sont juste",
+        "Liberté de choix et la liberté d'aller et venir",
+        "Liberté individuelle (la liberté d'opinion) et la liberté collective (le droit de grève)",
+        "Liberté de vivre et la liberté de mourir"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 54,
+        "question": "Au titre de quel loi un agent de sécurité a-t-il le droit d'appréhender ?",
+        "choices": [
+        "L'article 73 lui permet d'appréhender l'individu",
+        "L'article 53 lui permet d'appréhender l'individu",
+        "L'article 55 lui permet d'appréhender l'individu",
+        "L'article 803 lui permet d'appréhender l'individu"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 55,
+        "question": "Dans le cadre de son activité d'agent de sécurité, l'agent de sécurité doit porter une tenue ?",
+        "choices": [
+        "Particulière et qui ne porte pas confusion avec les services de sécurité publique conformément à l'article 613-4 du CSI",
+        "Soignée et qui ne porte pas confusion avec les services de sécurité publique conformément à l'article 226-4 du CSI",
+        "Soignée et qui ne porte pas confusion avec les services de sécurité publique conformément à l'article 813-4 du CSI",
+        "Soignée et qui ne porte pas confusion avec les services de sécurité publique conformément à l'article 122-5 du CSI"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 56,
+        "question": "Quel mot finissant en « té » est aussi une valeur de la République ?",
+        "choices": [
+        "Probité",
+        "Honnêteté",
+        "Laïcité",
+        "Gaîté",
+        "Sérénité"
+        ],
+        "correct": 2
+    },
+    {
+        "id": 57,
+        "question": "La carte professionnelle peut-être retirée :",
+        "choices": [
+        "Aucune des réponses précédentes",
+        "Change d'employeur",
+        "Déménage sur une autre région",
+        "Fait l'objet d'une inscription sur le casier judiciaire"
+        ],
+        "correct": 3
+    },
+    {
+        "id": 58,
+        "question": "Qui vote les lois en France ?",
+        "choices": [
+        "Le Parlement",
+        "Le Gouvernement",
+        "Les citoyens",
+        "Le Président de la République",
+        "Les magistrats"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 59,
+        "question": "Quelles sont les conditions de la défense en légitime défense ?",
+        "choices": [
+        "Elle doit être nécessaire, immédiate et proportionnée à l'attaque",
+        "Elle doit être immédiate, justifiée et proportionnée à l'attaque",
+        "Elle doit être simultanée, nécessaire et justifiée",
+        "Elle doit être injustifiée, réelle et actuelle"
+        ],
+        "correct": 0
+    },
+    {
+        "id": 60,
+        "question": "Il est interdit aux personnes exerçant une activité de sécurité privée :",
+        "choices": [
+        "De se livrer à une surveillance contre le vol à l'étalage",
+        "De se livrer à une surveillance dans un stade",
+        "Aucune des autres réponses",
+        "De s'immiscer dans le déroulement d'un conflit du travail",
+        "De se livrer à une surveillance sur des lieux recevant du public"
+        ],
+        "correct": 3
+    }
+
+]
