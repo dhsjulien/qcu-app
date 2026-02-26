@@ -773,66 +773,60 @@ function startQuiz() {
 function shuffleArray(array) {
   let arr = array.slice();
   for (let i = arr.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
+    let j = Math.floor(Math.random() * (i + 1));
     [arr[i], arr[j]] = [arr[j], arr[i]];
   }
   return arr;
 }
 
-// ------------------------------
-// Affiche la question actuelle
-// ------------------------------
 function showQuestion() {
-  const container = document.getElementById('question-container');
-  container.innerHTML = '';
+  const container = document.getElementById("question-container");
   const questionObj = selectedQuestions[currentIndex];
 
-  const q = document.createElement('h2');
-  q.textContent = `Question ${currentIndex + 1}: ${questionObj.question}`;
-  container.appendChild(q);
+  if (!questionObj) {
+    container.innerHTML = `<h2>Quiz terminé 🎉</h2>
+    <p>Score : ${score} / 20</p>
+    <button id="next-btn" onclick="startQuiz()">Recommencer</button>`;
+    return;
+  }
+
+  container.innerHTML = `<h2>Question ${currentIndex + 1} / 20</h2>
+    <p>${questionObj.question}</p>`;
 
   questionObj.choices.forEach((choice, index) => {
-    const btn = document.createElement('button');
+    const btn = document.createElement("button");
     btn.textContent = choice;
-    btn.className = 'choice-btn';
+    btn.classList.add("choice-btn");
     btn.onclick = () => selectAnswer(index);
     container.appendChild(btn);
   });
 }
 
-// ------------------------------
-// Gérer la sélection d'une réponse
-// ------------------------------
 function selectAnswer(selectedIndex) {
   const questionObj = selectedQuestions[currentIndex];
-  const buttons = document.querySelectorAll('.choice-btn');
+  const buttons = document.querySelectorAll(".choice-btn");
 
-  buttons.forEach((btn, i) => {
-    if (i === questionObj.correct) btn.classList.add('correct');
-    else if (i === selectedIndex && i !== questionObj.correct) btn.classList.add('wrong');
+  buttons.forEach((btn, index) => {
     btn.disabled = true;
+    if (index === questionObj.correct) {
+      btn.classList.add("correct");
+    }
+    if (index === selectedIndex && index !== questionObj.correct) {
+      btn.classList.add("wrong");
+    }
   });
 
-  if (selectedIndex === questionObj.correct) score++;
+  if (selectedIndex === questionObj.correct) {
+    score++;
+  }
 
-  const container = document.getElementById('question-container');
-  const nextBtn = document.createElement('button');
-  nextBtn.textContent = currentIndex < selectedQuestions.length - 1 ? 'Question suivante' : 'Terminer';
-  nextBtn.id = 'next-btn';
+  const nextBtn = document.createElement("button");
+  nextBtn.textContent = "Question suivante";
+  nextBtn.id = "next-btn";
   nextBtn.onclick = () => {
     currentIndex++;
-    if (currentIndex < selectedQuestions.length) showQuestion();
-    else showResult();
+    showQuestion();
   };
-  container.appendChild(nextBtn);
-}
 
-// ------------------------------
-// Afficher le résultat final
-// ------------------------------
-function showResult() {
-  const container = document.getElementById('question-container');
-  container.innerHTML = `<h2>Quiz terminé !</h2>
-                         <p>Votre score : ${score} / ${selectedQuestions.length}</p>
-                         <button onclick="startQuiz()" id="next-btn">Recommencer</button>`;
+  document.getElementById("question-container").appendChild(nextBtn);
 }
